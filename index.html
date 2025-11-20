@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Todo App</title>
+
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="./style.css">
+
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: "#8758ff",
+              second: "#1a1a40",
+            },
+            fontFamily: {
+              poppins: ["Poppins", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+
+  <body class="flex justify-center bg-primary font-poppins">
+    <div class="container mt-40 p-6 w-[400px] bg-second rounded-lg">
+      <h1 class="text-center text-white ">Get Things Done !</h1>
+
+      <div class="form-group mt-5 flex items-center justify-center">
+        <input
+          type="text"
+          placeholder="What is the task today ?"
+          id="input"
+          class="flex-1 text-white leading-10 border-2 border-primary bg-second px-2 outline-none"
+        />
+
+        <button
+          class="btn leading-10 px-3 border-2 border-primary bg-primary text-white font-medium"
+        >
+          Add Task
+        </button>
+      </div>
+
+      <ul class="task-list mt-5 list-none"></ul>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/uuid/8.2.0/uuid.min.js"></script>
+    <script src="./main.js"></script>
+  </body>
+</html>
